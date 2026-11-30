@@ -44,6 +44,20 @@ export function toCategorySlug(name: string): string {
 
 export const posts: Post[] = [
   {
+    slug: "raleigh-zoning-reform-rent-decline",
+    title: "공급이 답이었다 — 롤리, 조닝 개혁 후 실질 임대료 15% 하락",
+    date: "2026-11-30",
+    category: "투자 가이드",
+    excerpt:
+      "노스캐롤라이나 롤리가 2021~2022년 조닝 개혁 후 주택 인허가를 74% 늘리자 2022~2025년 실질 임대료가 15% 하락했습니다. 퓨 자선재단 연구 내용과 선벨트 임대 투자자가 확인해야 할 공급 지표를 정리합니다.",
+    readTime: 7,
+    tags: ["롤리", "노스캐롤라이나", "조닝 개혁", "임대료", "주택 공급", "선벨트", "시장 분석"],
+    coverImage:
+      "https://images.unsplash.com/photo-1756534919400-8b2562d76fe6?w=1200&q=80",
+    featured: false,
+    content: "",
+  },
+  {
     slug: "dollar-asset-retirement",
     title: "은퇴 자산, 왜 달러로 나눠 담아야 할까 — 서울 아파트 vs 미시간 주택 7년 비교",
     date: "2026-11-02",
