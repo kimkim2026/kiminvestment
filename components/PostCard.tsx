@@ -84,7 +84,6 @@ export default function PostCard({ post, featured = false, isNew = false }: Post
         {/* Date + Arrow */}
         <div className="flex items-center justify-between">
           <time style={{ color: isNew ? "#C9A84C" : "#555" }} className={isNew ? "text-sm font-medium" : "text-xs"}>
-            {isNew && "🆕 "}
             {new Date(post.date).toLocaleDateString("ko-KR", {
               year: "numeric",
               month: "long",

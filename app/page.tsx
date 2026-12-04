@@ -35,11 +35,6 @@ const CATEGORY_PICKS = [
   { slug: "korea-vs-usa-real-estate-investment", category: "나의 투자 경험담", color: "#e74c3c" },
 ];
 
-const EXCLUDED_SLUGS = [
-  FEATURED_SLUG,
-  ...CATEGORY_PICKS.map((p) => p.slug),
-];
-
 export default function HomePage() {
   const allPosts = getAllPosts();
   const featuredPost = getPostBySlug(FEATURED_SLUG);
@@ -47,9 +42,7 @@ export default function HomePage() {
     ...p,
     post: getPostBySlug(p.slug),
   })).filter((p) => p.post != null);
-  const recentPosts = allPosts
-    .filter((p) => !EXCLUDED_SLUGS.includes(p.slug))
-    .slice(0, 6);
+  const recentPosts = allPosts.slice(0, 3);
 
   const latestDateFormatted = allPosts[0]?.date
     ? new Date(allPosts[0].date).toLocaleDateString("ko-KR", { year: "numeric", month: "long", day: "numeric" })
@@ -66,16 +59,15 @@ export default function HomePage() {
           backgroundImage: "url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600')",
           backgroundSize: "cover",
           backgroundPosition: "center",
-          minHeight: "500px",
         }}
-        className="relative flex items-center overflow-hidden px-4 py-24"
+        className="relative flex items-center overflow-hidden px-4 py-8 md:py-12"
       >
         <div
           style={{ background: "rgba(0,0,0,0.6)" }}
           className="absolute inset-0"
         />
         <div className="max-w-6xl mx-auto w-full relative z-10 text-center">
-          <div className="inline-flex items-center gap-2 mb-6">
+          <div className="inline-flex items-center gap-2 mb-3">
             <div
               style={{ background: "var(--gold)", width: 8, height: 8 }}
               className="rounded-full animate-pulse"
@@ -85,29 +77,29 @@ export default function HomePage() {
             </span>
           </div>
 
-          <h1 className="font-bold leading-tight mb-4">
-            <span className="block text-[40px] md:text-6xl text-white mb-2">
+          <h1 className="font-bold leading-tight mb-3">
+            <span className="block text-[32px] md:text-5xl text-white mb-1.5">
               김통찰의 미국 부동산
             </span>
-            <span style={{ color: "#C9A84C" }} className="block text-[26px] md:text-4xl">
+            <span style={{ color: "#C9A84C" }} className="block text-xl md:text-3xl">
               한국인이 미국 집주인 되는 법
             </span>
           </h1>
 
-          <p className="text-base md:text-lg leading-relaxed mb-10 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.75)" }}>
+          <p className="hidden sm:block text-sm md:text-base leading-relaxed mb-4 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.75)" }}>
             미국 부동산 구매 프로세스부터 융자, 세금 신고, LLC 설립까지 —
             직접 경험한 내용을 한국어로 쉽게 알려드립니다.
           </p>
 
-          <div className="flex justify-center mb-6">
+          <div className="flex justify-center mt-4 sm:mt-0">
             <span
               style={{
                 color: "#C9A84C",
                 background: "rgba(201, 168, 76, 0.1)",
-                fontSize: "14px",
+                fontSize: "13px",
                 border: "1px solid rgba(201, 168, 76, 0.25)",
               }}
-              className="inline-block px-4 py-2 rounded-full text-center leading-snug"
+              className="inline-block px-4 py-1.5 rounded-full text-center leading-snug"
             >
               🏠 미국 부동산 8년 · 10채 이상 직접 운용 중인 집주인이 씁니다
             </span>
@@ -117,38 +109,38 @@ export default function HomePage() {
       </section>
 
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 space-y-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 space-y-16">
 
-        {/* Author Intro */}
-        <div
-          style={{ border: "1px solid rgba(201,168,76,0.35)", background: "rgba(201,168,76,0.05)" }}
-          className="rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4"
-        >
-          <div
-            style={{ background: "rgba(201,168,76,0.12)", border: "1px solid rgba(201,168,76,0.3)", flexShrink: 0 }}
-            className="w-14 h-14 rounded-full flex items-center justify-center text-3xl"
-          >
-            🏡
-          </div>
-          <div className="flex-1 min-w-0">
-            <p style={{ color: "#C9A84C", fontSize: "16px" }} className="font-bold leading-snug mb-1">
-              사고, 세 놓고, 수리하고, 팔았습니다 — 8년의 기록
-            </p>
-            <p style={{ color: "#fff", fontSize: "14px" }} className="mb-1">
-              단독주택부터 듀플렉스까지, 10채 이상 직접 운용한 집주인입니다
-            </p>
-            <p style={{ color: "#888", fontSize: "13px" }}>
-              구매부터 세입자 관리, 세금 신고까지 실전 경험을 공유합니다.
-            </p>
-          </div>
-          <Link
-            href="/about"
-            style={{ color: "#C9A84C", fontSize: "13px", flexShrink: 0 }}
-            className="font-medium hover:opacity-75 transition-opacity whitespace-nowrap"
-          >
-            운영자 소개 →
-          </Link>
-        </div>
+        {/* Recent Posts */}
+        {recentPosts.length > 0 && (
+          <section>
+            <div className="flex items-center justify-between mb-6">
+              <div className="flex items-center gap-3">
+                <div style={{ background: "#C9A84C", width: 4 }} className="h-6 rounded-full" />
+                <h2 className="text-xl font-bold flex items-center gap-2 flex-wrap" style={{ color: "var(--foreground)" }}>
+                  최근 글
+                  {latestDateFormatted && (
+                    <span style={{ color: "#C9A84C", fontSize: "13px", fontWeight: "normal" }}>
+                      · 마지막 업데이트: {latestDateFormatted}
+                    </span>
+                  )}
+                </h2>
+              </div>
+              <Link
+                href="/blog"
+                style={{ color: "#C9A84C" }}
+                className="text-sm font-medium hover:opacity-80 transition-opacity"
+              >
+                전체 보기 →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {recentPosts.map((post) => (
+                <PostCard key={post.slug} post={post} isNew={new Date(post.date) >= sevenDaysAgo} />
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Featured Post */}
         {featuredPost && (
@@ -246,36 +238,36 @@ export default function HomePage() {
           </section>
         )}
 
-        {/* Recent Posts */}
-        {recentPosts.length > 0 && (
-          <section>
-            <div className="flex items-center justify-between mb-6">
-              <div className="flex items-center gap-3">
-                <div style={{ background: "#C9A84C", width: 4 }} className="h-6 rounded-full" />
-                <h2 className="text-xl font-bold flex items-center gap-2 flex-wrap" style={{ color: "var(--foreground)" }}>
-                  최근 글
-                  {latestDateFormatted && (
-                    <span style={{ color: "#C9A84C", fontSize: "13px", fontWeight: "normal" }}>
-                      · 마지막 업데이트: {latestDateFormatted}
-                    </span>
-                  )}
-                </h2>
-              </div>
-              <Link
-                href="/blog"
-                style={{ color: "#C9A84C" }}
-                className="text-sm font-medium hover:opacity-80 transition-opacity"
-              >
-                전체 보기 →
-              </Link>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {recentPosts.map((post) => (
-                <PostCard key={post.slug} post={post} isNew={new Date(post.date) >= sevenDaysAgo} />
-              ))}
-            </div>
-          </section>
-        )}
+        {/* Author Intro */}
+        <div
+          style={{ border: "1px solid rgba(201,168,76,0.35)", background: "rgba(201,168,76,0.05)" }}
+          className="rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4"
+        >
+          <div
+            style={{ background: "rgba(201,168,76,0.12)", border: "1px solid rgba(201,168,76,0.3)", flexShrink: 0 }}
+            className="w-14 h-14 rounded-full flex items-center justify-center text-3xl"
+          >
+            🏡
+          </div>
+          <div className="flex-1 min-w-0">
+            <p style={{ color: "#C9A84C", fontSize: "16px" }} className="font-bold leading-snug mb-1">
+              사고, 세 놓고, 수리하고, 팔았습니다 — 8년의 기록
+            </p>
+            <p style={{ color: "#fff", fontSize: "14px" }} className="mb-1">
+              단독주택부터 듀플렉스까지, 10채 이상 직접 운용한 집주인입니다
+            </p>
+            <p style={{ color: "#888", fontSize: "13px" }}>
+              구매부터 세입자 관리, 세금 신고까지 실전 경험을 공유합니다.
+            </p>
+          </div>
+          <Link
+            href="/about"
+            style={{ color: "#C9A84C", fontSize: "13px", flexShrink: 0 }}
+            className="font-medium hover:opacity-75 transition-opacity whitespace-nowrap"
+          >
+            운영자 소개 →
+          </Link>
+        </div>
 
       </div>
     </>
