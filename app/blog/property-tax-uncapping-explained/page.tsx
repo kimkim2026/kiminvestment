@@ -131,12 +131,6 @@ export default function PropertyTaxUncappingExplainedPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="같은 동네, 비슷한 집인데 왜 재산세는 다를까"
-        description="미국에서는 같은 동네, 비슷한 크기의 집이라도 재산세가 두 배 이상 차이 나는 경우가 흔합니다."
-        url="https://www.kiminvestment.com/blog/property-tax-uncapping-explained"
-      />
-
       {/* ── 본문 ── */}
       <article className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -232,7 +226,7 @@ export default function PropertyTaxUncappingExplainedPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: AMBER, width: 4 }}

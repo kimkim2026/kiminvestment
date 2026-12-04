@@ -160,12 +160,6 @@ export default function HomeSellingGuidePage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 부동산 매도 가이드 — 초보 셀러를 위한 전 과정 정리"
-        description="미국에서 집을 팔 때 거쳐야 하는 준비부터 클로징, 세금까지 전 과정을 8단계로 정리합니다."
-        url="https://www.kiminvestment.com/blog/home-selling-guide"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -578,7 +572,7 @@ export default function HomeSellingGuidePage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GOLD, width: 4 }}

@@ -173,11 +173,6 @@ export default function BrrrrStrategyPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="BRRRR 전략으로 미국 부동산 투자금 회수하기"
-        url="https://www.kiminvestment.com/blog/brrrr-strategy"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -936,7 +931,7 @@ export default function BrrrrStrategyPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

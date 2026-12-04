@@ -248,8 +248,6 @@ export default function RaleighZoningReformRentDeclinePage() {
         </div>
       </div>
 
-      <ShareButtons title={TITLE} url={URL} />
-
       {/* ── 도입 ── */}
       <section className="mb-14">
         <P>
@@ -552,7 +550,7 @@ export default function RaleighZoningReformRentDeclinePage() {
       <ShareButtons title={TITLE} url={URL} />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <SectionTitle sub="투자 지역을 고르기 전에 아래 글들도 함께 읽어보시기 바랍니다.">
           함께 읽으면 좋은 글
         </SectionTitle>

@@ -244,8 +244,6 @@ export default function DollarAssetRetirementPage() {
         </div>
       </div>
 
-      <ShareButtons title={TITLE} url={URL} />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <Paragraph>
@@ -420,7 +418,7 @@ export default function DollarAssetRetirementPage() {
       <ShareButtons title={TITLE} url={URL} />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

@@ -162,12 +162,6 @@ export default function UsMultiPropertyInvestmentPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 다주택 투자의 장점 — 한국과 다른 이유"
-        description="월세 수입, 대출 레버리지, 세금 공제, 1031 Exchange, 지역 다양성까지 미국식 다주택 투자의 다섯 가지 장점을 정리합니다."
-        url="https://www.kiminvestment.com/blog/us-multi-property-investment"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -495,7 +489,7 @@ export default function UsMultiPropertyInvestmentPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

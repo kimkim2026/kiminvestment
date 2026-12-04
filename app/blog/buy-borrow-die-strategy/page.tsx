@@ -131,12 +131,6 @@ export default function BuyBorrowDieStrategyPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="Buy Borrow Die 절세 전략 — 미국 자산가들이 세금을 줄이는 방법"
-        description="팔지 않고 자산을 키우는 미국 부호들의 대표적인 절세 전략, Buy Borrow Die의 개념과 원리를 한국인 투자자 눈높이에서 정리했습니다."
-        url="https://www.kiminvestment.com/blog/buy-borrow-die-strategy"
-      />
-
       {/* ── 본문 ── */}
       <article className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -258,7 +252,7 @@ export default function BuyBorrowDieStrategyPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: AMBER, width: 4 }}

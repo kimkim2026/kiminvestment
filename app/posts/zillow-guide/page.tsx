@@ -106,12 +106,6 @@ export default function ZillowGuidePage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="Zillow로 미국 첫 집 사기 — 단계별 완전 가이드"
-        description="미국 최대 부동산 플랫폼 Zillow 사용법을 한국인 눈높이에서 쉽게 설명합니다."
-        url="https://www.kiminvestment.com/posts/zillow-guide"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -650,7 +644,7 @@ export default function ZillowGuidePage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: "var(--gold)", width: 4 }}

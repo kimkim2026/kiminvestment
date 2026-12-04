@@ -105,12 +105,6 @@ export default function EvictionLawyerCostPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 퇴거 소송 변호사 비용 실제 공개 — 인보이스로 낱낱이 분석"
-        description="미시간 세입자 퇴거 소송에서 실제 지불한 변호사 비용 $626을 인보이스 항목별로 공개합니다."
-        url="https://www.kiminvestment.com/blog/eviction-lawyer-cost"
-      />
-
       {/* ── 도입 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -549,7 +543,7 @@ export default function EvictionLawyerCostPage() {
       />
 
       {/* ── 관련 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: "var(--gold)", width: 4 }}

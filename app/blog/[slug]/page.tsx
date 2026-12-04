@@ -415,29 +415,23 @@ export default async function PostPage({ params }: Props) {
       {/* Divider */}
       <div style={{ background: "var(--border)" }} className="h-px mb-10" />
 
-      <ShareButtons
-        title={post.title}
-        description={post.excerpt}
-        url={`https://www.kiminvestment.com/blog/${post.slug}`}
-      />
-
       {/* Article Content */}
       <article className="prose-custom">
         {renderMarkdown(post.content)}
       </article>
 
-      {/* Divider */}
-      <div style={{ background: "var(--border)" }} className="h-px mt-12 mb-8" />
-
-      <ShareButtons
-        title={post.title}
-        description={post.excerpt}
-        url={`https://www.kiminvestment.com/blog/${post.slug}`}
-      />
+      {/* 공유 영역 (ShareButtons 자체 상단 구분선 사용) */}
+      <div className="mt-12">
+        <ShareButtons
+          title={post.title}
+          description={post.excerpt}
+          url={`https://www.kiminvestment.com/blog/${post.slug}`}
+        />
+      </div>
 
       {/* 함께 읽으면 좋은 글 */}
       {relatedList.length > 0 && (
-        <section className="mb-10">
+        <section className="mt-12 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div style={{ background: "var(--gold)", width: 4 }} className="h-6 rounded-full flex-shrink-0" />
             <h2 className="text-lg font-bold" style={{ color: "var(--foreground)" }}>

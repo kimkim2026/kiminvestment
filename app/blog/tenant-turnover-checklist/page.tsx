@@ -211,11 +211,6 @@ export default function TenantTurnoverChecklistPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="세입자가 나간 후 새 세입자 받기 전에 반드시 해야 할 일"
-        url="https://www.kiminvestment.com/blog/tenant-turnover-checklist"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>

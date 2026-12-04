@@ -219,12 +219,6 @@ export default function InterestRateRealEstateCorrelationPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="금리가 오르면 미국 집값은 정말 떨어질까요"
-        description="2026년 9월 현재 연준 금리와 모기지 금리 동향을 바탕으로, 금리 변화가 미국 부동산 투자에 실제로 어떤 영향을 주는지 한국인 투자자 관점에서 정리합니다."
-        url="https://www.kiminvestment.com/blog/interest-rate-real-estate-correlation"
-      />
-
       {/* ── 본문 ── */}
       <article className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -419,7 +413,7 @@ export default function InterestRateRealEstateCorrelationPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: BLUE, width: 4 }}

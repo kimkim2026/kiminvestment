@@ -164,12 +164,6 @@ export default function MortgageRate2026AugustPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="2026년 8월 모기지 금리 6.76%, 올해 최고치 — 지금 사도 될까?"
-        description="2026년 8월 기준 30년 고정 모기지 금리가 올해 최고 수준을 기록했습니다. 금리 상승 배경과 매물 재고 증가가 투자자에게 주는 의미를 짚어봅니다."
-        url="https://www.kiminvestment.com/blog/mortgage-rate-2026-august"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -418,7 +412,7 @@ export default function MortgageRate2026AugustPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

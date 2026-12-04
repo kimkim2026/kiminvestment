@@ -160,12 +160,6 @@ export default function RealEstateSellingTaxGuidePage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 부동산 매도 시 세금 완전 정리 — 초보자를 위한 쉬운 설명"
-        description="양도소득세, 감가상각 환수, FIRPTA 원천징수, 1031 Exchange까지 초보 투자자 눈높이에서 정리합니다."
-        url="https://www.kiminvestment.com/blog/real-estate-selling-tax-guide"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed" style={{ color: "#bbb" }}>
@@ -594,7 +588,7 @@ export default function RealEstateSellingTaxGuidePage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: AMBER, width: 4 }}

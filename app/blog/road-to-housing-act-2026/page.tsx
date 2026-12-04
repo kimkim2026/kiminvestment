@@ -165,12 +165,6 @@ export default function RoadToHousingAct2026Page() {
         </div>
       </div>
 
-      <ShareButtons
-        title="21st Century ROAD to Housing Act 완전정리 — 한국인 투자자가 알아야 할 것"
-        description="2026년 7월 발효된 미국 주택 법안 ROAD to Housing Act의 핵심 내용과 기관 투자자 규제가 개인 투자자에게 미치는 실제 영향을 정리합니다."
-        url="https://www.kiminvestment.com/blog/road-to-housing-act-2026"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -562,7 +556,7 @@ export default function RoadToHousingAct2026Page() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: AMBER, width: 4 }}

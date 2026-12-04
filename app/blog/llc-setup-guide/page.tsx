@@ -201,8 +201,6 @@ export default function LlcSetupGuidePage() {
         </div>
       </div>
 
-      <ShareButtons title={TITLE} description={DESCRIPTION} url={URL} />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -681,7 +679,7 @@ export default function LlcSetupGuidePage() {
       <ShareButtons title={TITLE} description={DESCRIPTION} url={URL} />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div style={{ background: AMBER, width: 4 }} className="h-6 rounded-full flex-shrink-0" />
           <h2 className="text-2xl font-bold" style={{ color: "var(--foreground)" }}>

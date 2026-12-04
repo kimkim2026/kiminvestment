@@ -142,11 +142,6 @@ export default function EvictionUpdatePage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="Eviction 업데이트 — 드디어 마무리됩니다 (6개월의 기록)"
-        url="https://www.kiminvestment.com/blog/eviction-update-2026"
-      />
-
       {/* ── 서두 & 이전 글 안내 박스 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-6" style={{ color: "#bbb" }}>
@@ -450,7 +445,7 @@ export default function EvictionUpdatePage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

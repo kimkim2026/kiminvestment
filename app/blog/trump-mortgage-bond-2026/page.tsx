@@ -164,12 +164,6 @@ export default function TrumpMortgageBond2026Page() {
         </div>
       </div>
 
-      <ShareButtons
-        title="트럼프發 2000억 달러 모기지 채권 매입, 금리 인하 효과는?"
-        description="트럼프 행정부가 모기지 금리 인하를 위해 2000억 달러 규모의 모기지 채권 매입을 지시했습니다. 실제 효과와 전망을 정리합니다."
-        url="https://www.kiminvestment.com/blog/trump-mortgage-bond-2026"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -421,7 +415,7 @@ export default function TrumpMortgageBond2026Page() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

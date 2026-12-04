@@ -143,11 +143,6 @@ export default function RoofReplacementCompletedPage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="지붕 교체 완료 후기 — $20,000 체크 한 장으로 끝낸 공사 전 과정"
-        url="https://www.kiminvestment.com/blog/roof-replacement-completed"
-      />
-
       {/* ── 도입부 & 이전 글 안내 박스 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-6" style={{ color: "#bbb" }}>
@@ -575,7 +570,7 @@ export default function RoofReplacementCompletedPage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

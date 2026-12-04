@@ -167,12 +167,6 @@ export default function ForeignOwnershipStateLaws2026Page() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 36개 주 외국인 부동산 소유 제한법 확산 — 한국인도 해당될까?"
-        description="미국 여러 주에서 외국인의 부동산 소유를 제한하는 법이 확산되고 있습니다. 어떤 국적이 대상이며 한국인 투자자는 해당되는지 정리합니다."
-        url="https://www.kiminvestment.com/blog/foreign-ownership-state-laws-2026"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -439,7 +433,7 @@ export default function ForeignOwnershipStateLaws2026Page() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: AMBER, width: 4 }}

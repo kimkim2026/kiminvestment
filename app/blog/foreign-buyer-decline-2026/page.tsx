@@ -164,12 +164,6 @@ export default function ForeignBuyerDecline2026Page() {
         </div>
       </div>
 
-      <ShareButtons
-        title="2026년 외국인 미국 부동산 매수 19% 감소, 그 이유는?"
-        description="전미부동산협회(NAR) 최신 보고서 기준 외국인의 미국 주택 매수가 1년 새 19% 감소했습니다. 그 배경과 한국인 투자자에게 주는 의미를 정리합니다."
-        url="https://www.kiminvestment.com/blog/foreign-buyer-decline-2026"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -431,7 +425,7 @@ export default function ForeignBuyerDecline2026Page() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: GREEN, width: 4 }}

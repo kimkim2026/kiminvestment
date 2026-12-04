@@ -226,11 +226,6 @@ export default function UsInvestmentRegionGuidePage() {
         </div>
       </div>
 
-      <ShareButtons
-        title="미국 부동산 투자, 어느 지역이 좋을까? — 한국인을 위한 지역별 완전 가이드"
-        url="https://www.kiminvestment.com/blog/us-investment-region-guide"
-      />
-
       {/* ── 들어가며 ── */}
       <section className="mb-14">
         <p className="text-base leading-relaxed mb-4" style={{ color: "#bbb" }}>
@@ -889,7 +884,7 @@ export default function UsInvestmentRegionGuidePage() {
       />
 
       {/* ── 함께 읽으면 좋은 글 ── */}
-      <section className="mb-14">
+      <section className="mt-12 mb-14">
         <div className="flex items-center gap-3 mb-2">
           <div
             style={{ background: BLUE, width: 4 }}
