@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
 import { getAllPosts, getPostBySlug, categoryToSlug } from "@/lib/posts";
+import type { Post, RelatedPost } from "@/lib/posts";
 import type { Metadata } from "next";
 import ShareButtons from "@/components/ShareButtons";
 
@@ -302,6 +303,27 @@ function renderMarkdown(content: string) {
   return elements;
 }
 
+// relatedPosts가 없는 글용 자동 추천: 현재 글 제외, 공통 태그 수 → 같은 카테고리 → 최신 순
+function pickRelatedPosts(current: Post, allPosts: Post[], limit = 3): RelatedPost[] {
+  const currentTags = new Set(current.tags);
+  return allPosts
+    .filter((p) => p.slug !== current.slug)
+    .map((p, recencyRank) => ({
+      p,
+      recencyRank, // allPosts는 이미 최신순 정렬
+      sharedTags: p.tags.filter((t) => currentTags.has(t)).length,
+      sameCategory: p.category === current.category ? 1 : 0,
+    }))
+    .sort(
+      (a, b) =>
+        b.sharedTags - a.sharedTags ||
+        b.sameCategory - a.sameCategory ||
+        a.recencyRank - b.recencyRank
+    )
+    .slice(0, limit)
+    .map(({ p }) => ({ slug: p.slug, title: p.title, category: p.category, excerpt: p.excerpt }));
+}
+
 export default async function PostPage({ params }: Props) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
@@ -312,6 +334,11 @@ export default async function PostPage({ params }: Props) {
   const currentIndex = allPosts.findIndex((p) => p.slug === slug);
   const prevPost = currentIndex < allPosts.length - 1 ? allPosts[currentIndex + 1] : null;
   const nextPost = currentIndex > 0 ? allPosts[currentIndex - 1] : null;
+
+  const relatedList: RelatedPost[] =
+    post.relatedPosts && post.relatedPosts.length > 0
+      ? post.relatedPosts
+      : pickRelatedPosts(post, allPosts);
 
   const color = categoryColors[post.category] || "var(--gold)";
 
@@ -409,7 +436,7 @@ export default async function PostPage({ params }: Props) {
       />
 
       {/* 함께 읽으면 좋은 글 */}
-      {post.relatedPosts && post.relatedPosts.length > 0 && (
+      {relatedList.length > 0 && (
         <section className="mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div style={{ background: "var(--gold)", width: 4 }} className="h-6 rounded-full flex-shrink-0" />
@@ -418,7 +445,7 @@ export default async function PostPage({ params }: Props) {
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {post.relatedPosts.map(({ slug, title, category, excerpt }) => {
+            {relatedList.map(({ slug, title, category, excerpt }) => {
               const cc = relatedCategoryColors[category] ?? { text: "var(--gold)", bg: "rgba(201,168,76,0.15)" };
               return (
                 <Link
