@@ -109,7 +109,7 @@ export default function HomePage() {
       </section>
 
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 space-y-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-0 space-y-16">
 
         {/* Recent Posts */}
         {recentPosts.length > 0 && (
@@ -199,14 +199,7 @@ export default function HomePage() {
                         {featuredPost.excerpt}
                       </p>
                     </div>
-                    <div className="flex items-center justify-between">
-                      <time style={{ color: "#555" }} className="text-xs">
-                        {new Date(featuredPost.date).toLocaleDateString("ko-KR", {
-                          year: "numeric",
-                          month: "long",
-                          day: "numeric",
-                        })}
-                      </time>
+                    <div className="flex items-center justify-end">
                       <span
                         style={{ background: "#C9A84C", color: "#000" }}
                         className="px-5 py-2 rounded-lg text-sm font-semibold hover:opacity-90 transition-opacity"
@@ -231,8 +224,8 @@ export default function HomePage() {
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-              {categoryPosts.map(({ post, color }) => (
-                <PostCard key={post!.slug} post={post!} />
+              {categoryPosts.map(({ post }) => (
+                <PostCard key={post!.slug} post={post!} hideDate alwaysShowReadMore />
               ))}
             </div>
           </section>

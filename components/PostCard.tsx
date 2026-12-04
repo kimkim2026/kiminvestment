@@ -16,9 +16,19 @@ interface PostCardProps {
   post: Post;
   featured?: boolean;
   isNew?: boolean;
+  /** 날짜 숨김 (홈 주제별 추천글 등) */
+  hideDate?: boolean;
+  /** "읽기 →"를 호버 없이 항상 금색으로 표시 */
+  alwaysShowReadMore?: boolean;
 }
 
-export default function PostCard({ post, featured = false, isNew = false }: PostCardProps) {
+export default function PostCard({
+  post,
+  featured = false,
+  isNew = false,
+  hideDate = false,
+  alwaysShowReadMore = false,
+}: PostCardProps) {
   const color = categoryColors[post.category] || "var(--gold)";
 
   return (
@@ -83,16 +93,18 @@ export default function PostCard({ post, featured = false, isNew = false }: Post
 
         {/* Date + Arrow */}
         <div className="flex items-center justify-between">
-          <time style={{ color: isNew ? "#C9A84C" : "#555" }} className={isNew ? "text-sm font-medium" : "text-xs"}>
-            {new Date(post.date).toLocaleDateString("ko-KR", {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
-          </time>
+          {!hideDate && (
+            <time style={{ color: isNew ? "#C9A84C" : "#555" }} className={isNew ? "text-sm font-medium" : "text-xs"}>
+              {new Date(post.date).toLocaleDateString("ko-KR", {
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+              })}
+            </time>
+          )}
           <span
             style={{ color: "var(--gold)" }}
-            className="text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity"
+            className={`ml-auto text-sm font-medium ${alwaysShowReadMore ? "" : "opacity-0 group-hover:opacity-100 transition-opacity"}`}
           >
             읽기 →
           </span>

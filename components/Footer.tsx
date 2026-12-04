@@ -31,6 +31,29 @@ export default function Footer() {
               한국인이 미국 집주인 되는 법.<br />
               미국 부동산 투자의 모든 것을 실전 경험으로 공유합니다.
             </p>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+              <li>
+                <Link href="/contact" style={{ color: "#888" }} className="text-sm hover:opacity-80 transition-opacity">
+                  문의하기
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" style={{ color: "#888" }} className="text-sm hover:opacity-80 transition-opacity">
+                  운영자 소개
+                </Link>
+              </li>
+              <li>
+                <a
+                  href="https://blog.naver.com/kimtongchal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#888" }}
+                  className="text-sm hover:opacity-80 transition-opacity"
+                >
+                  네이버 블로그
+                </a>
+              </li>
+            </ul>
           </div>
 
           {/* Topics */}
