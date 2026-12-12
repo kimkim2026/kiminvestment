@@ -44,6 +44,20 @@ export function toCategorySlug(name: string): string {
 
 export const posts: Post[] = [
   {
+    slug: "seoul-apartment-volatility",
+    title: "서울 집값의 진짜 문제는 '높이'가 아니라 '출렁임'입니다",
+    date: "2026-12-12",
+    category: "투자 가이드",
+    excerpt:
+      "2020~2025년 서울, 뉴욕, 미국 전국 집값을 같은 방식의 실거래 지수로 비교했습니다. 연평균 상승률은 비슷한데 서울만 2.5~5배 크게 흔들렸고, 그 출렁임이 불안과 정책의 악순환을 만듭니다.",
+    readTime: 8,
+    tags: ["서울 아파트", "집값 변동성", "케이스실러", "뉴욕 부동산", "부동산 정책", "한미 비교"],
+    coverImage:
+      "https://images.unsplash.com/photo-1691071207776-4c90bc27005d?w=1200&q=80",
+    featured: false,
+    content: "",
+  },
+  {
     slug: "raleigh-zoning-reform-rent-decline",
     title: "공급이 답이었다 — 롤리, 조닝 개혁 후 실질 임대료 15% 하락",
     date: "2026-11-30",
